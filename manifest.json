@@ -1,2 +1,7 @@
-{{"name":"unietudient","short_name":"unitudient"},
-"display": "standalone"}}
+{
+  "name": "unietudient",
+  "short_name": "unietudient",
+  "display": "standalone",
+  "start_url": "/",
+  "icons": []
+}
